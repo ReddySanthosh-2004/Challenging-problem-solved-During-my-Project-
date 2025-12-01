@@ -1,0 +1,5 @@
+
+Most Challenging Problem Solved-Durng my Vitamin Deficiency Detection using Deep learning Model
+
+
+The most significant challenge encountered during this project was managing the 337 MB ConvNeXt V2 model weights file within GitHub's 100 MB file size limitation while maintaining seamless deployment to Hugging Face Spaces. The solution involved implementing Git Large File Storage (Git LFS) to track the .pth weights file separately, configuring .gitattributes for automatic large file handling, and ensuring the deployment pipeline correctly retrieved LFS-tracked files during the build process. Additionally, optimizing the Docker container to efficiently download and cache the large model without exceeding memory limits required strategic multi-stage builds and careful layer ordering. This implementation now enables automatic deployment with a single git push command while maintaining complete version control over both source code and trained model weights. The successful resolution demonstrates effective handling of machine learning deployment constraints in production cloud environments.
